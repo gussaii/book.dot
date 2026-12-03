@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book.dot — Корзина</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="Index.html"><b>Book.dot</b><span>—Книги и точка</span></a>
+    <div class="search">
+      <input type="text" placeholder="Название, Автор книги...">
+    </div>
+    <div class="city">г. Урай</div>
+  </header>
+
+  <main class="layout">
+    <div class="content" style="max-width: 900px; margin: 0 auto;">
+      <div class="cart-head">
+        <h2>Корзина</h2>
+        <span class="count">товаров в корзине: <span id="cart-count">0</span></span>
+      </div>
+
+      <div class="cart-items" id="cart-items"></div>
+
+      <div class="cart-total-row">
+        <span class="total">Итого: <span id="cart-total">0 ₽</span></span>
+        <button class="btn btn-big" onclick="checkout()">Оформить доставку</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book.dot — Главная</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html"><b>Book.dot</b><span>—Книги и точка</span></a>
+    <div class="search">
+      <input type="text" placeholder="Название, Автор книги...">
+    </div>
+    <div class="city">г. Урай</div>
+    
+    <a class="cart-link" href="cart.html">
+      🛒 <span>Корзина</span>
+      <span class="cart-count" id="cartCount">0</span>
+    </a>
+    
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <h2>Категории</h2>
+      <a class="disabled">Русская литература</a>
+      <h3>Жанры</h3>
+      <a class="disabled">Романтика</a>
+      <a href="category.html">Ужасы</a>
+      <a class="disabled">Комедия</a>
+    </aside>
+
+    <div class="content">
+      <div class="banner">
+        <div>
+          <div class="small">Новогодняя акция!</div>
+          <h2>СКИДКА 30%</h2>
+          <div class="small">На книги с зимней тематикой</div>
+        </div>
+        <div class="emoji">📖</div>
+      </div>
+
+      <div class="cards">
+     
+        <div class="book-card" data-book="1" data-title="Рождество и красный кардинал" data-author="Фэнни Флегг" data-price="750">
+          <div class="thumb"><img src="images/newyear.jpg" alt="Обложка"></div>
+          <h3>Рождество и красный кардинал</h3>
+          <div class="author">Фэнни Флегг</div>
+          <div class="row-bottom">
+            <button class="btn add-btn">Добавить в корзину</button>
+            <span class="price">750 ₽</span>
+          </div>
+        </div>
+
+       
+        <div class="book-card" data-book="2" data-title="Уши королевы Берты" data-author="А. Никольская" data-price="620">
+          <div class="thumb"><img src="images/newyear2.jpg" alt="Обложка"></div>
+          <h3>Гордость и предубеждение</h3>
+          <div class="author">Джейн Остин</div>
+          <div class="row-bottom">
+            <button class="btn add-btn">Добавить в корзину</button>
+            <span class="price">620 ₽</span>
+          </div>
+        </div>
+
+
+        <div class="book-card" data-book="3" data-title="Двенадцать месяцев" data-author="С. Я. Маршак" data-price="890">
+          <div class="thumb"><img src="images/newyear3.jpg" alt="Обложка"></div>
+          <h3>Двенадцать месяцев</h3>
+          <div class="author">С. Я. Маршак</div>
+          <div class="row-bottom">
+            <button class="btn add-btn">Добавить в корзину</button>
+            <span class="price">890 ₽</span>
+          </div>
+        </div>
+
+        <div class="book-card" data-book="5" data-title="Мороз" data-author="Н. Некрасов" data-price="250">
+          <div class="thumb"><img src="images/newyear5.jpg" alt="Обложка"></div>
+          <h3>Мороз</h3>
+          <div class="author">Н. Некрасов</div>
+          <div class="row-bottom">
+            <button class="btn add-btn">Добавить в корзину</button>
+            <span class="price">250 ₽</span>
+          </div>
+        </div>
+
+        <div class="book-card" data-book="6" data-title="Ночь перед рождеством" data-author="Н. В. Гоголь" data-price="230">
+          <div class="thumb"><img src="images/newyear6.jpg" alt="Обложка"></div>
+          <h3>Ночь перед рождеством</h3>
+          <div class="author">Н. В. Гоголь</div>
+          <div class="row-bottom">
+            <button class="btn add-btn">Добавить в корзину</button>
+            <span class="price">230 ₽</span>
+          </div>
+        </div>
+
+        
+        <div class="book-card" data-book="7" data-title="Дед Мороз и лето" data-author="М. Аромштам" data-price="320">
+          <div class="thumb"><img src="images/newyear7.jpg" alt="Обложка"></div>
+          <h3>Дед Мороз и лето</h3>
+          <div class="author">М. Аромштам</div>
+          <div class="row-bottom">
+            <button class="btn add-btn">Добавить в корзину</button>
+            <span class="price">320 ₽</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

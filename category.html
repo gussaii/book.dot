@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book.dot — Ужасы</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="Index.html"><b>Book.dot</b><span>—Книги и точка</span></a>
+    <div class="search">
+      <input type="text" placeholder="Название, Автор книги...">
+    </div>
+    <div class="city">г. Урай</div>
+
+    <a class="cart-link" href="cart.html">
+      🛒 <span>Корзина</span>
+      <span class="cart-count" id="cartCount">0</span>
+    </a>
+    
+
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <h2>Категории</h2>
+      <a class="disabled">Русская литература</a>
+      <h3>Жанры</h3>
+      <a class="disabled">Романтика</a>
+      <a href="category.html" class="active">Ужасы</a>
+      <a class="disabled">Комедия</a>
+    </aside>
+
+    <div class="content">
+      <h1 class="page-title">Ужасы</h1>
+
+      
+      <div class="book-row" data-book="4" data-title="Кладбище домашних животных" data-author="Стивен Кинг" data-price="590">
+        <div class="thumb"><img src="horror.jpg" alt="Обложка"></div>
+        <div class="row-info">
+          <h3>Кладбище домашних животных</h3>
+          <div class="author">Стивен Кинг</div>
+          <div class="price">590 ₽</div>
+        </div>
+        <button class="btn add-btn">Добавить в корзину</button>
+      </div>
+
+      
+      <div class="book-row" data-book="5" data-title="Дракула" data-author="Б. Стокер" data-price="890">
+        <div class="thumb"><img src="horror2.jpg" alt="Обложка"></div>
+        <div class="row-info">
+          <h3>Дракула</h3>
+          <div class="author">Б. Стокер</div>
+          <div class="price">890 ₽</div>
+        </div>
+        <button class="btn add-btn">Добавить в корзину</button>
+      </div>
+
+     
+      <div class="book-row" data-book="6" data-title="Зов Ктулху" data-author="Г. Лавкрафт" data-price="749">
+        <div class="thumb"><img src="horror3.jpg" alt="Обложка"></div>
+        <div class="row-info">
+          <h3>Зов Ктулху</h3>
+          <div class="author">Г. Лавкрафт</div>
+          <div class="price">749 ₽</div>
+        </div>
+        <button class="btn add-btn">Добавить в корзину</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
